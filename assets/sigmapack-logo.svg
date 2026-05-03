@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  
+  <g>
+    <rect x="2" y="14" width="52" height="52" rx="4" fill="#0E7FBF"></rect>
+    
+    <path d="M18 26 H40 V32 H26 L34 40 L26 48 H40 V54 H18 V49 L26 41 L18 33 Z" fill="#FFFFFF"></path>
+    
+    <path d="M44 38 L50 41 L44 44 Z" fill="#F39200"></path>
+  </g>
+  <g font-family="&#39;Space Grotesk&#39;,&#39;Inter&#39;,sans-serif" font-weight="700">
+    <text x="66" y="46" font-size="28" fill="#FFFFFF" letter-spacing="-0.5">sigma<tspan fill="#F39200">pack</tspan></text>
+    <text x="66" y="62" font-size="9.5" fill="#9DB1C2" letter-spacing="2.4" font-weight="500">SOLUCIONES DE EMPAQUE INDUSTRIAL</text>
+  </g>
+</svg>
